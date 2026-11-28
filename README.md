@@ -4,9 +4,10 @@ A personal job application management system being developed into an AI-powered 
 
 ## Current Features
 
-- Add a job application
+- Add multiple job applications in a single session
 - Store application details in memory
-- Display application records
+- Case-insensitive continuation prompts
+- Display all stored applications
 
 ## Planned Features
 
