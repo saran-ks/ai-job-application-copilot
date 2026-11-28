@@ -4,10 +4,13 @@ A personal job application management system being developed into an AI-powered 
 
 ## Current Features
 
-- Add multiple job applications in a single session
-- Store application details in memory
-- Case-insensitive continuation prompts
-- Display all stored applications
+- Interactive command-line menu.
+- Add multiple job applications.
+- View all stored job applications.
+- Handle empty application lists.
+- Validate menu selections.
+- Exit the application gracefully.
+- Store application data in memory during execution.
 
 ## Planned Features
 
